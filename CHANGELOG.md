@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.4](https://github.com/syntasso/kratix-python/compare/v0.4.3...v0.4.4) (2026-12-10)
+
+
+### Build System
+
+* **deps:** bump Python deps in uv.lock ([ea7dd7d](https://github.com/syntasso/kratix-python/commit/ea7dd7d5c3f307dcb1ac284028d7894bb15aeba7))
+* **deps:** bump Python deps in uv.lock ([2e22159](https://github.com/syntasso/kratix-python/commit/2e2215981f5576a11d6570c6f3265bd7ff268d11))
+* **deps:** update kubernetes requirement ([16aa070](https://github.com/syntasso/kratix-python/commit/16aa0707ac0a2048307691198d676d4719120c30))
+* **deps:** update kubernetes requirement ([#56](https://github.com/syntasso/kratix-python/issues/56)) ([58129fa](https://github.com/syntasso/kratix-python/commit/58129fa464bfb1d95b00d7bafe26ca3dd986638b))
+* **deps:** update kubernetes requirement from &lt;37,&gt;=33.0.0 to &gt;=33.0.0,&lt;38 ([1e7fa68](https://github.com/syntasso/kratix-python/commit/1e7fa6866d908666b5ea3161d786eeb882af7559))
+
 ## [0.4.3](https://github.com/syntasso/kratix-python/compare/v0.4.2...v0.4.3) (2026-04-01)
 
 
